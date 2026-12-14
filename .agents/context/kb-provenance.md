@@ -1,10 +1,8 @@
-# Knowledge base provenance
+# Source provenance
 
-Designizen owns the shared business, brand, creative and product knowledge. The [OfficePress KB at the import revision](https://github.com/officepress/officepress/blob/cd579da60546d8208c7f5beeb0e4d3fb72ea5185/.agents/context/index.md) supplied the original context, references, specifications and resources. The brand kit retains its original paths. Historical implementation proofs link to the same OfficePress revision.
+This KB owns shared direction for Forge and its creative apps. The [original migration commit](https://github.com/designizen/designizen/tree/863ef83af9ee85e27888f9cb5c55ad977808b331) contains the broad OfficePress import. The current tree retains Forge product, creative and commercial material. The original OfficePress KB continues to hold its broader suite direction.
 
-The [Forge project at the import revision](https://github.com/designizen/desktop/blob/e6148f0ddabe746b004ff4d2a8e40b5878119406/.agents/context/index.md) supplied the approved commercial direction and its source excerpts. The investor briefings retain their dated assumptions and evidence boundaries.
-
-- [OfficePress investor and CEO briefing](../../docs/investor/README.md) covers the broader suite and its models.
-- [App Forge investor briefing](../../inputs/app-forge/docs/investor/README.md) covers Forge's prototype and pre-seed planning.
-
-The [desktop KB](https://github.com/designizen/desktop/blob/main/.agents/context/index.md) owns desktop implementation and releases. The [services KB](https://github.com/designizen/services/blob/main/.agents/context/index.md) owns service deployment and operations. The [agents KB](https://github.com/designizen/agents/blob/main/.agents/context/index.md) owns persona authoring, evaluation and publishing guidance.
+- [Forge project direction at import](https://github.com/designizen/desktop/blob/e6148f0ddabe746b004ff4d2a8e40b5878119406/.agents/context/app-forge.md) records dated product decisions and their detailed source material.
+- [Forge creative direction at import](https://github.com/designizen/desktop/blob/e6148f0ddabe746b004ff4d2a8e40b5878119406/.agents/context/creative-direction.md) identifies the original native design archive and exact archived inputs.
+- [Commercial decision excerpts](../resources/prompts/2026-11-16-commercial-model-approved-excerpts.md) record the approved Forge pricing direction.
+- [App Forge investor briefing](../../inputs/app-forge/docs/investor/README.md) preserves prototype and pre-seed business research with its dated assumptions.
