@@ -80,5 +80,4 @@ warnings from `.agents/workflows/` or `.agents/skills/`.
 After setup and after each workflow pass, tell the user what changed, the validation result, any blocker or user decision still needed, and the recommended next step.
 
 When several next steps are realistic, include up to two useful alternatives. Use the [Agent Workspace Rules Reference](references/00001-agent-workspace-rules.md) when choosing the next step.
-
 <!-- agent-workspace-rules:end -->

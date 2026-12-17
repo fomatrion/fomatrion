@@ -1,0 +1,218 @@
+# Design system
+
+Generated from the canvases on every save — edits here are overwritten. The lasting notes
+(voice, when to use what) belong in `.opcd/design-notes.md`.
+
+## Tokens
+
+- $a-body (string): "Inter"
+- $a-heading (string): "Inter Tight"
+- $a-line (color): "#D6E2F2"
+- $a-muted (color): "#526783"
+- $a-surface (color): "#F2F6FC"
+- $app-canvas (color): "#EBEDF3"
+- $app-icon-inverse (color): "#FFFFFF"
+- $app-ink (color): "#151C2D"
+- $app-label (string): "Inter"
+- $b-body (string): "DM Sans"
+- $b-heading (string): "Fraunces"
+- $b-line (color): "#DADFD9"
+- $b-muted (color): "#586B80"
+- $b-surface (color): "#F5F4EF"
+- $brand-blue (color): "#0051BA"
+- $brand-light (color): "#78B2FF"
+- $brand-navy (color): "#00317B"
+- $c-body (string): "IBM Plex Sans"
+- $c-heading (string): "Space Grotesk"
+- $c-line (color): "#B9D3F6"
+- $c-muted (color): "#45648D"
+- $c-surface (color): "#EAF2FF"
+- $cd-blue (color): "#0051BA"
+- $cd-body (string): "Inter"
+- $cd-code (string): "IBM Plex Mono"
+- $cd-ink (color): "#08162C"
+- $cd-margin (number): 120
+- $cd-mist (color): "#EAF2FF"
+- $cd-paper (color): "#FFFFFF"
+- $cd-sky (color): "#78B2FF"
+- $cd-sub (color): "#45648D"
+- $cd-title (string): "Inter Tight"
+- $ds-action (color): "#78B2FF"
+- $ds-hover (color): "#A1CAFF"
+- $ds-ice (color): "#BCD9FF"
+- $ds-line (color): "#344F72"
+- $ds-night (color): "#08162C"
+- $ds-panel (color): "#102440"
+- $ds-raised (color): "#193356"
+- $ds-secondary (color): "#B5C9E6"
+- $ds-shadow (color): "#00317B1A"
+- $font-mono (string): "IBM Plex Mono"
+- $guide-mode-ink (color): "$brand-navy"
+- $guide-mode-label (string): "IBM Plex Mono"
+- $icon-blue (color): "$mark-blue"
+- $icon-charcoal (color): "#303030"
+- $icon-label (string): "Inter"
+- $layers-font (string): "Inter"
+- $layers-gap (number): 12
+- $layers-radius (number): 10
+- $mark-blue (color): "#1679F4"
+- $mc-blue (color): "#0051BA"
+- $mc-body (string): "Inter"
+- $mc-code (string): "IBM Plex Mono"
+- $mc-ink (color): "#08162C"
+- $mc-mist (color): "#EAF2FF"
+- $mc-paper (color): "#FFFFFF"
+- $mc-sky (color): "#78B2FF"
+- $mc-title (string): "Inter Tight"
+- $proof-black (color): "#000000"
+- $proof-blue (color): "$mark-blue"
+- $space-large (number): 48
+- $space-medium (number): 24
+- $space-small (number): 16
+- $ui-action (color): "#F5F5F5"
+- $ui-boundary (color): "#898989"
+- $ui-boundary-light (color): "#747474"
+- $ui-canvas (color): "#F3F3F3"
+- $ui-edge (color): "#C7C7C7"
+- $ui-hover (color): "#DDDDDD"
+- $ui-ice (color): "#F4F4F4"
+- $ui-ink (color): "#191919"
+- $ui-line (color): "#565656"
+- $ui-muted (color): "#555555"
+- $ui-night (color): "#141414"
+- $ui-panel (color): "#222222"
+- $ui-paper (color): "#FFFFFF"
+- $ui-raised (color): "#393939"
+- $ui-secondary (color): "#C6C6C6"
+- $ui-selected (color): "#DEDEDE"
+- $ui-shadow (color): "#00000020"
+- $web-action (color): "#175DE5"
+- $web-alt (color): "#0D1930"
+- $web-bg (color): "#080F20"
+- $web-body (string): "Inter"
+- $web-clear (color): "#175DE500"
+- $web-coral (color): "#FF693C"
+- $web-cream (color): "#FFE5B4"
+- $web-display (string): "Inter Tight"
+- $web-fade (color): "#080F2000"
+- $web-glow (color): "#276FFF"
+- $web-groove (color): "#FFFFFF25"
+- $web-line (color): "#233656"
+- $web-muted (color): "#B5C6E3"
+- $web-orbit (color): "#75ACFF36"
+- $web-paper (color): "#F7F6EF"
+- $web-shadow (color): "#00061699"
+- $white (color): "#FFFFFF"
+- $workspace-shadow (color): "#00317B30"
+
+## Colors in use
+
+- $white — ×304
+- $cd-ink — ×206
+- $brand-navy — ×175
+- $web-cream — ×156
+- $web-coral — ×150
+- $a-muted — ×125
+- $ui-secondary — ×121
+- $web-bg — ×110
+- $brand-blue — ×108
+- $cd-sky — ×102
+- $mc-sky — ×80
+- $a-line — ×70
+- $mc-mist — ×68
+- $ui-ink — ×67
+- $web-groove — ×66
+- $brand-light — ×54
+- $ui-panel — ×54
+- $cd-blue — ×53
+- $mc-blue — ×47
+- $cd-mist — ×43
+- …and 38 more
+- #FFE7AE (raw) — ×10
+- #D74E61 (raw) — ×8
+- #DA4873 (raw) — ×8
+- #EA675D (raw) — ×8
+- #F6C460 (raw) — ×8
+- #FFDED8 (raw) — ×8
+- #FFF2D4 (raw) — ×8
+- #30485A (raw) — ×7
+- #8C90CB (raw) — ×6
+- #E97994 (raw) — ×6
+- #E9A342 (raw) — ×6
+- #4C6B35 (raw) — ×5
+- #53703A (raw) — ×4
+- #633549 (raw) — ×3
+- #A3412266 (raw) — ×3
+- #40522D (raw) — ×2
+- #56395E (raw) — ×2
+- #FFF1D8 (raw) — ×2
+- #FFF2BB (raw) — ×2
+- #38462F (raw) — ×1
+- …and 21 more
+
+## Typography
+
+- $font-mono · 500 · 14px — ×83
+- $app-label · 500 · 14px — ×44
+- $app-label · 500 · 13px — ×33
+- $a-body · 400 · 17px — ×30
+- $cd-body · 600 · 17px — ×28
+- $cd-code · 600 · 15px — ×28
+- $cd-code · 600 · 14px — ×22
+- $icon-label · 600 · 16px — ×20
+- $a-body · 400 · 18px — ×18
+- $web-body · 400 · 6.090032px — ×18
+- $font-mono · 500 · 13px — ×17
+- $a-body · 600 · 19px — ×16
+- $layers-font · 400 · 14px — ×15
+- $font-mono · 500 · 12px — ×14
+- $a-body · 500 · 14px — ×13
+- $layers-font · 400 · 12px — ×13
+- $app-label · 600 · 14px — ×12
+- $web-body · 400 · 16px — ×12
+- $a-body · 400 · 15px — ×11
+- $cd-body · 400 · 19px — ×11
+- …and 173 more
+
+## Corners
+
+- 0px — ×552
+- 1px — ×294
+- 2px — ×138
+- 8px — ×72
+- 4px — ×39
+- 12px — ×38
+- 9px — ×26
+- 5px — ×23
+- 10px — ×17
+- 18px — ×12
+- 5.864727272727274px — ×11
+- 5.963636363636363px — ×11
+- 6.011345454545455px — ×11
+- 8.125454545454545px — ×11
+- 8.2px — ×11
+- 8.581818181818182px — ×11
+- 8.796363636363635px — ×11
+- 3px — ×10
+- 14px — ×9
+- 6px — ×9
+- …and 51 more
+
+## Screens
+
+- Fomatrion  /  01  Identity standards — 1440×1900
+- Fomatrion  /  02  Website & desktop concept — 1440×1900
+- Fomatrion  /  03  Communications & product branding — 1440×1900
+- Fomatrion  /  04  Design tokens & desktop sizing — 1440×1900
+- Fomatrion / 05A Brand foundation & strategy — 1440×1900
+- Fomatrion / 06–13 Visual and application guidelines — 1440×6120
+- Fomatrion / 09B Layers workspace · Home — 1440×1040
+- Fomatrion / 09B Layers workspace · Templates — 1440×980
+- Fomatrion / Landing page — 1440×3940
+- Fomatrion / 04 Marketing and campaign direction — 1440×1900
+- Fomatrion / 14 Product stories · Ten apps in one project — 1440×3040
+- Fomatrion / 15 Launch campaign · Sound into shape — 1440×2160
+- Fomatrion / 05B Voice, messaging and interaction states — 1440×1760
+- Fomatrion / 01B Universal logo — 1440×720
+- Fomatrion / 01C App icons in light and dark modes — 1440×808
+

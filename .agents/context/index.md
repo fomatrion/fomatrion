@@ -1,10 +1,10 @@
-# Designizen Forge knowledge base
+# Fomatrion knowledge base
 
-Start here for the shared direction of Forge Desktop and its creative apps.
+Start here for the shared direction of Fomatrion Desktop and its creative apps.
 
-- [Forge product direction](app-forge.md) covers the desktop shell, current creative apps and intended scope.
-- [Forge business model and pricing](business-model.md) covers approved pricing, persona economics, affordability and launch gates.
-- [Forge brand identity](brand.md) covers the inherited shell and app marks and where to find the design kit.
-- [Forge creative direction](design-source.md) covers shared visual and interaction guidance, plus the authoritative Forge design references.
-- [Source provenance](kb-provenance.md) records the scope of the migration, source revisions and Forge investor research.
+- [Fomatrion product direction](product-direction.md) covers the desktop shell, current creative apps and intended scope.
+- [Fomatrion business model and pricing](business-model.md) covers approved pricing, persona economics, affordability and launch gates.
+- [Fomatrion brand direction](brand.md) covers positioning, voice, the universal logo, the app mark family and the logo kit.
+- [Fomatrion creative direction](design-source.md) covers typography, composition, desktop modes, art direction, communications and campaigns.
+- [Source provenance](kb-provenance.md) records the current design archive, commercial decisions and dated investor research.
 - [Knowledge maintenance](knowledge-maintenance.md) covers how to update shared direction and use implementation KBs.

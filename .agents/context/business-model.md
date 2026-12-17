@@ -1,4 +1,4 @@
-# App Forge business model and pricing
+# Fomatrion business model and pricing
 
 Authority: the owner's explicit acceptance on 2026-11-16 of the commercial recommendations in the pricing discussion. [Approved commercial excerpts and recommendation record](../resources/prompts/2026-11-16-commercial-model-approved-excerpts.md) preserves the bounded source and research links. This page is accepted planning direction, not evidence of shipped billing, traction, willingness to pay or an approved operating budget. It supersedes the original lower lifetime prices and separate agent subscription proposal.
 
@@ -37,7 +37,7 @@ A clearly bounded $400 All Apps founding offer is an option, followed by the ong
 
 “Lifetime” needs a published licence scope before sale: version coverage, future upgrades, new apps, support and product discontinuation. It does not imply lifetime persona access or funded AI inference. All Apps annual coverage and the entitlement to Diagrams after expiry also require a specification.
 
-Commercial labels are retained from the pricing discussion. Product direction currently names UIUX and Layers; the relationship of Wireframes to UIUX and Layouts to Layers needs confirmation before creating SKUs. This page does not rename apps or expand implemented product scope; see [project direction](https://github.com/designizen/desktop/blob/e6148f0ddabe746b004ff4d2a8e40b5878119406/.agents/context/app-forge.md) and [creative direction](https://github.com/designizen/desktop/blob/e6148f0ddabe746b004ff4d2a8e40b5878119406/.agents/context/creative-direction.md).
+The table preserves the names used in the pricing discussion. Confirm whether Wireframes corresponds to UIUX and Layouts to Layers before creating SKUs. [Product direction](product-direction.md), [brand direction](brand.md)
 
 ## Persona wallet and hiring
 
@@ -124,4 +124,4 @@ Open decisions before commercial implementation:
 5. Founding-offer limits, if used; no campaign is active by virtue of this plan.
 6. Persona quality gates and provider compatibility, plus the later organization offer and its funding requirements.
 
-Marketplace payment implementation remains open in [project direction, Gap G-02](https://github.com/designizen/desktop/blob/e6148f0ddabe746b004ff4d2a8e40b5878119406/.agents/context/app-forge.md#gaps). Historical specs that defer payment, licensing or receipts remain accurate implementation records; this accepted commercial plan does not close those engineering gaps.
+Production marketplace checkout, licensing and receipts require release verification separately from the accepted pricing plan. [Desktop release ownership](https://github.com/fomatrion/desktop/blob/main/.agents/context/fomatrion-releases.md)

@@ -1,0 +1,555 @@
+{
+  "format": "opcd",
+  "formatVersion": 2,
+  "version": "2.19",
+  "variables": {
+    "brand-blue": {
+      "type": "color",
+      "value": "#0051BA"
+    },
+    "brand-navy": {
+      "type": "color",
+      "value": "#00317B"
+    },
+    "brand-light": {
+      "type": "color",
+      "value": "#78B2FF"
+    },
+    "white": {
+      "type": "color",
+      "value": "#FFFFFF"
+    },
+    "a-surface": {
+      "type": "color",
+      "value": "#F2F6FC"
+    },
+    "a-line": {
+      "type": "color",
+      "value": "#D6E2F2"
+    },
+    "a-muted": {
+      "type": "color",
+      "value": "#526783"
+    },
+    "a-heading": {
+      "type": "string",
+      "value": "Inter Tight"
+    },
+    "a-body": {
+      "type": "string",
+      "value": "Inter"
+    },
+    "b-surface": {
+      "type": "color",
+      "value": "#F5F4EF"
+    },
+    "b-line": {
+      "type": "color",
+      "value": "#DADFD9"
+    },
+    "b-muted": {
+      "type": "color",
+      "value": "#586B80"
+    },
+    "b-heading": {
+      "type": "string",
+      "value": "Fraunces"
+    },
+    "b-body": {
+      "type": "string",
+      "value": "DM Sans"
+    },
+    "c-surface": {
+      "type": "color",
+      "value": "#EAF2FF"
+    },
+    "c-line": {
+      "type": "color",
+      "value": "#B9D3F6"
+    },
+    "c-muted": {
+      "type": "color",
+      "value": "#45648D"
+    },
+    "c-heading": {
+      "type": "string",
+      "value": "Space Grotesk"
+    },
+    "c-body": {
+      "type": "string",
+      "value": "IBM Plex Sans"
+    },
+    "font-mono": {
+      "type": "string",
+      "value": "IBM Plex Mono"
+    },
+    "space-small": {
+      "type": "number",
+      "value": 16
+    },
+    "space-medium": {
+      "type": "number",
+      "value": 24
+    },
+    "space-large": {
+      "type": "number",
+      "value": 48
+    },
+    "workspace-shadow": {
+      "type": "color",
+      "value": "#00317B30"
+    },
+    "ds-night": {
+      "type": "color",
+      "value": "#08162C"
+    },
+    "ds-panel": {
+      "type": "color",
+      "value": "#102440"
+    },
+    "ds-raised": {
+      "type": "color",
+      "value": "#193356"
+    },
+    "ds-line": {
+      "type": "color",
+      "value": "#344F72"
+    },
+    "ds-secondary": {
+      "type": "color",
+      "value": "#B5C9E6"
+    },
+    "ds-ice": {
+      "type": "color",
+      "value": "#BCD9FF"
+    },
+    "ds-action": {
+      "type": "color",
+      "value": "#78B2FF"
+    },
+    "ds-hover": {
+      "type": "color",
+      "value": "#A1CAFF"
+    },
+    "ds-shadow": {
+      "type": "color",
+      "value": "#00317B1A"
+    },
+    "app-ink": {
+      "type": "color",
+      "value": "#151C2D"
+    },
+    "app-canvas": {
+      "type": "color",
+      "value": "#EBEDF3"
+    },
+    "app-label": {
+      "type": "string",
+      "value": "Inter"
+    },
+    "guide-mode-label": {
+      "type": "string",
+      "value": "IBM Plex Mono"
+    },
+    "guide-mode-ink": {
+      "type": "color",
+      "value": "$brand-navy"
+    },
+    "web-bg": {
+      "type": "color",
+      "value": "#080F20"
+    },
+    "web-alt": {
+      "type": "color",
+      "value": "#0D1930"
+    },
+    "web-line": {
+      "type": "color",
+      "value": "#233656"
+    },
+    "web-muted": {
+      "type": "color",
+      "value": "#B5C6E3"
+    },
+    "web-action": {
+      "type": "color",
+      "value": "#175DE5"
+    },
+    "web-glow": {
+      "type": "color",
+      "value": "#276FFF"
+    },
+    "web-clear": {
+      "type": "color",
+      "value": "#175DE500"
+    },
+    "web-paper": {
+      "type": "color",
+      "value": "#F7F6EF"
+    },
+    "web-orbit": {
+      "type": "color",
+      "value": "#75ACFF36"
+    },
+    "web-shadow": {
+      "type": "color",
+      "value": "#00061699"
+    },
+    "web-display": {
+      "type": "string",
+      "value": "Inter Tight"
+    },
+    "web-body": {
+      "type": "string",
+      "value": "Inter"
+    },
+    "web-coral": {
+      "type": "color",
+      "value": "#FF693C"
+    },
+    "web-cream": {
+      "type": "color",
+      "value": "#FFE5B4"
+    },
+    "web-groove": {
+      "type": "color",
+      "value": "#FFFFFF25"
+    },
+    "web-fade": {
+      "type": "color",
+      "value": "#080F2000"
+    },
+    "cd-ink": {
+      "type": "color",
+      "value": "#08162C"
+    },
+    "cd-blue": {
+      "type": "color",
+      "value": "#0051BA"
+    },
+    "cd-sky": {
+      "type": "color",
+      "value": "#78B2FF"
+    },
+    "cd-mist": {
+      "type": "color",
+      "value": "#EAF2FF"
+    },
+    "cd-paper": {
+      "type": "color",
+      "value": "#FFFFFF"
+    },
+    "cd-sub": {
+      "type": "color",
+      "value": "#45648D"
+    },
+    "cd-title": {
+      "type": "string",
+      "value": "Inter Tight"
+    },
+    "cd-body": {
+      "type": "string",
+      "value": "Inter"
+    },
+    "cd-code": {
+      "type": "string",
+      "value": "IBM Plex Mono"
+    },
+    "cd-margin": {
+      "type": "number",
+      "value": 120
+    },
+    "mc-ink": {
+      "type": "color",
+      "value": "#08162C"
+    },
+    "mc-blue": {
+      "type": "color",
+      "value": "#0051BA"
+    },
+    "mc-sky": {
+      "type": "color",
+      "value": "#78B2FF"
+    },
+    "mc-mist": {
+      "type": "color",
+      "value": "#EAF2FF"
+    },
+    "mc-paper": {
+      "type": "color",
+      "value": "#FFFFFF"
+    },
+    "mc-title": {
+      "type": "string",
+      "value": "Inter Tight"
+    },
+    "mc-body": {
+      "type": "string",
+      "value": "Inter"
+    },
+    "mc-code": {
+      "type": "string",
+      "value": "IBM Plex Mono"
+    },
+    "layers-font": {
+      "type": "string",
+      "value": "Inter"
+    },
+    "layers-gap": {
+      "type": "number",
+      "value": 12
+    },
+    "layers-radius": {
+      "type": "number",
+      "value": 10
+    },
+    "ui-night": {
+      "type": "color",
+      "value": "#141414"
+    },
+    "ui-panel": {
+      "type": "color",
+      "value": "#222222"
+    },
+    "ui-raised": {
+      "type": "color",
+      "value": "#393939"
+    },
+    "ui-line": {
+      "type": "color",
+      "value": "#565656"
+    },
+    "ui-secondary": {
+      "type": "color",
+      "value": "#C6C6C6"
+    },
+    "ui-ice": {
+      "type": "color",
+      "value": "#F4F4F4"
+    },
+    "ui-action": {
+      "type": "color",
+      "value": "#F5F5F5"
+    },
+    "ui-hover": {
+      "type": "color",
+      "value": "#DDDDDD"
+    },
+    "ui-shadow": {
+      "type": "color",
+      "value": "#00000020"
+    },
+    "ui-ink": {
+      "type": "color",
+      "value": "#191919"
+    },
+    "ui-canvas": {
+      "type": "color",
+      "value": "#F3F3F3"
+    },
+    "ui-muted": {
+      "type": "color",
+      "value": "#555555"
+    },
+    "ui-edge": {
+      "type": "color",
+      "value": "#C7C7C7"
+    },
+    "ui-selected": {
+      "type": "color",
+      "value": "#DEDEDE"
+    },
+    "ui-paper": {
+      "type": "color",
+      "value": "#FFFFFF"
+    },
+    "ui-boundary": {
+      "type": "color",
+      "value": "#898989"
+    },
+    "ui-boundary-light": {
+      "type": "color",
+      "value": "#747474"
+    },
+    "app-icon-inverse": {
+      "type": "color",
+      "value": "#FFFFFF"
+    },
+    "proof-blue": {
+      "type": "color",
+      "value": "$mark-blue"
+    },
+    "proof-black": {
+      "type": "color",
+      "value": "#000000"
+    },
+    "icon-blue": {
+      "type": "color",
+      "value": "$mark-blue"
+    },
+    "icon-charcoal": {
+      "type": "color",
+      "value": "#303030"
+    },
+    "icon-label": {
+      "type": "string",
+      "value": "Inter"
+    },
+    "mark-blue": {
+      "type": "color",
+      "value": "#1679F4"
+    }
+  },
+  "frames": [
+    {
+      "file": "frames/bgEED.json",
+      "id": "bgEED",
+      "name": "Fomatrion  /  01  Identity standards",
+      "x": 0,
+      "y": 2720,
+      "width": 1440,
+      "height": 1900,
+      "hash": "8b7fc2589183"
+    },
+    {
+      "file": "frames/7ePhX.json",
+      "id": "7ePhX",
+      "name": "Fomatrion  /  02  Website & desktop concept",
+      "x": 1560,
+      "y": 2720,
+      "width": 1440,
+      "height": 1900,
+      "hash": "8478745247b1"
+    },
+    {
+      "file": "frames/gUqW6.json",
+      "id": "gUqW6",
+      "name": "Fomatrion  /  03  Communications & product branding",
+      "x": 3120,
+      "y": 2720,
+      "width": 1440,
+      "height": 1900,
+      "hash": "c4c417eead26"
+    },
+    {
+      "file": "frames/faFfA.json",
+      "id": "faFfA",
+      "name": "Fomatrion  /  04  Design tokens & desktop sizing",
+      "x": 4680,
+      "y": 2720,
+      "width": 1440,
+      "height": 1900,
+      "hash": "d616c2eef2ba"
+    },
+    {
+      "file": "frames/zI0UQ.json",
+      "id": "zI0UQ",
+      "name": "Fomatrion / 05A Brand foundation & strategy",
+      "x": 6240,
+      "y": 2720,
+      "width": 1440,
+      "height": 1900,
+      "hash": "df836b09ca24"
+    },
+    {
+      "file": "frames/XOiNi.json",
+      "id": "XOiNi",
+      "name": "Fomatrion / 06–13 Visual and application guidelines",
+      "x": 7800,
+      "y": 2720,
+      "width": 1440,
+      "height": 6120,
+      "hash": "e87d0f3ab611"
+    },
+    {
+      "file": "frames/kh9kQ.json",
+      "id": "kh9kQ",
+      "name": "Fomatrion / 09B Layers workspace · Home",
+      "x": 9360,
+      "y": 2720,
+      "width": 1440,
+      "height": 1040,
+      "hash": "03c550dbf34c"
+    },
+    {
+      "file": "frames/SjSIG.json",
+      "id": "SjSIG",
+      "name": "Fomatrion / 09B Layers workspace · Templates",
+      "x": 9360,
+      "y": 3925,
+      "width": 1440,
+      "height": 980,
+      "hash": "8d026034055e"
+    },
+    {
+      "file": "frames/mFmIb.json",
+      "id": "mFmIb",
+      "name": "Fomatrion / Landing page",
+      "x": 10971,
+      "y": 2706,
+      "width": 1440,
+      "height": 3940,
+      "hash": "7dd38f78fff6"
+    },
+    {
+      "file": "frames/VBjge.json",
+      "id": "VBjge",
+      "name": "Fomatrion / 04 Marketing and campaign direction",
+      "x": 12531,
+      "y": 2706,
+      "width": 1440,
+      "height": 1900,
+      "hash": "6ee8376175f5"
+    },
+    {
+      "file": "frames/yMcqx.json",
+      "id": "yMcqx",
+      "name": "Fomatrion / 14 Product stories · Ten apps in one project",
+      "x": 14100,
+      "y": 2706,
+      "width": 1440,
+      "height": 3040,
+      "hash": "ee4c0ecaed99"
+    },
+    {
+      "file": "frames/slpjV.json",
+      "id": "slpjV",
+      "name": "Fomatrion / 15 Launch campaign · Sound into shape",
+      "x": 12531,
+      "y": 4726,
+      "width": 1440,
+      "height": 2160,
+      "hash": "858bf82d1bbd"
+    },
+    {
+      "file": "frames/Ev1Fo.json",
+      "id": "Ev1Fo",
+      "name": "Fomatrion / 05B Voice, messaging and interaction states",
+      "x": 6240,
+      "y": 4740,
+      "width": 1440,
+      "height": 1760,
+      "hash": "622c4105bd66"
+    },
+    {
+      "file": "frames/NbBnG.json",
+      "id": "NbBnG",
+      "name": "Fomatrion / 01B Universal logo",
+      "x": 0,
+      "y": 4740,
+      "width": 1440,
+      "height": 720,
+      "hash": "4f2cf95aa2d8"
+    },
+    {
+      "file": "frames/ovg8A.json",
+      "id": "ovg8A",
+      "name": "Fomatrion / 01C App icons in light and dark modes",
+      "x": 0,
+      "y": 5580,
+      "width": 1440,
+      "height": 808,
+      "hash": "51a76bce7cb3"
+    }
+  ]
+}
